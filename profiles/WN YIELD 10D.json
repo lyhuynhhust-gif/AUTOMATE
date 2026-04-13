@@ -1,0 +1,660 @@
+{
+    "name": "WN YIELD 10D",
+    "actions": [
+        {
+            "type": "open_app",
+            "app_name": "YMS Vina",
+            "delay": 1.5
+        },
+        {
+            "type": "click",
+            "x": 617,
+            "y": 48,
+            "button": "left",
+            "element": "[PaneControl] OCR: Manufacturin QuatityManag EQP Managem Qual",
+            "object_name": "[PaneControl] OCR: Manufacturin QuatityManag EQP Managem Qual",
+            "delay": 1.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "Manufacturin QuatityManag EQP Managem Qual"
+            },
+            "ocr_text": "Manufacturin QuatityManag EQP Managem Qual",
+            "image_path": "WN YIELD 7D_images\\Step_01_click.png"
+        },
+        {
+            "type": "click",
+            "x": 83,
+            "y": 137,
+            "button": "left",
+            "element": "[PaneControl] OCR: d Factory ALL",
+            "object_name": "[PaneControl] OCR: d Factory ALL",
+            "delay": 1.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "d ee"
+            },
+            "ocr_text": "d ee",
+            "image_path": "WN YIELD 7D_images\\Step_02_click.png"
+        },
+        {
+            "type": "click",
+            "x": 463,
+            "y": 182,
+            "button": "left",
+            "element": "[PaneControl] OCR: au",
+            "object_name": "[PaneControl] OCR: au",
+            "delay": 2.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "au"
+            },
+            "ocr_text": "au",
+            "image_path": "WN YIELD 7D_images\\Step_03_click.png"
+        },
+        {
+            "type": "key",
+            "key": "backspace",
+            "element": "",
+            "object_name": "Key: backspace",
+            "delay": 1.2
+        },
+        {
+            "type": "key",
+            "key": "backspace",
+            "element": "",
+            "object_name": "Key: backspace",
+            "delay": 0.39
+        },
+        {
+            "type": "key",
+            "key": "10",
+            "element": "",
+            "object_name": "Key: 10",
+            "delay": 2.0
+        },
+        {
+            "type": "click",
+            "x": 229,
+            "y": 305,
+            "button": "left",
+            "element": "[PaneControl] OCR: PRE MANUFACTURING",
+            "object_name": "[PaneControl] OCR: PRE MANUFACTURING",
+            "delay": 2.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "PRE MANUFACTURING"
+            },
+            "ocr_text": "PRE MANUFACTURING",
+            "image_path": "WN YIELD 7D_images\\Step_07_click.png"
+        },
+        {
+            "type": "click",
+            "x": 890,
+            "y": 157,
+            "button": "left",
+            "element": "[PaneControl] OCR: OCOM",
+            "object_name": "[PaneControl] OCR: OCOM",
+            "delay": 1.49,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "OCOM"
+            },
+            "ocr_text": "OCOM",
+            "image_path": "WN YIELD 7D_images\\Step_08_click.png"
+        },
+        {
+            "type": "select_items_by_name",
+            "items": [
+                "WN",
+                "WNA",
+                "WNC",
+                "WNS"
+            ],
+            "group_automation_id": "ctlProductGroup",
+            "box_name": "Product Group",
+            "window_name": "Quality Analysis [RankTrend]",
+            "checkbox_offset_x": 10,
+            "object_name": "[Product Group] WN, WNA, WNC...",
+            "element": "",
+            "delay": 1.0
+        },
+        {
+            "type": "click",
+            "x": 497,
+            "y": 461,
+            "button": "left",
+            "element": "[PaneControl] OCR: RANK OITEM",
+            "object_name": "[PaneControl] OCR: RANK OITEM",
+            "delay": 1.31,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "RANK OITEM"
+            },
+            "ocr_text": "RANK OITEM",
+            "image_path": "WN YIELD 7D_images\\Step_10_click.png"
+        },
+        {
+            "type": "click",
+            "x": 226,
+            "y": 544,
+            "button": "left",
+            "element": "Unknown Element",
+            "object_name": "Unknown Element",
+            "delay": 2.02,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": ""
+            },
+            "ocr_text": "",
+            "image_path": "WN YIELD 7D_images\\Step_11_click.png"
+        },
+        {
+            "type": "click",
+            "x": 548,
+            "y": 574,
+            "button": "left",
+            "element": "[PaneControl] OCR: O proe_sinv",
+            "object_name": "[PaneControl] OCR: O proe_sinv",
+            "delay": 3.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "O proe_sinv"
+            },
+            "ocr_text": "O proe_sinv",
+            "image_path": "WN YIELD 7D_images\\Step_12_click.png"
+        },
+        {
+            "type": "click",
+            "x": 1135,
+            "y": 455,
+            "button": "left",
+            "element": "[PaneControl] OCR: Pl OFAB ON/A Oo PSS",
+            "object_name": "[PaneControl] OCR: Pl OFAB ON/A Oo PSS",
+            "delay": 2.1,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "Pl OFAB ON/A Oo PSS"
+            },
+            "ocr_text": "Pl OFAB ON/A Oo PSS",
+            "image_path": "WN YIELD 7D_images\\Step_13_click.png"
+        },
+        {
+            "type": "click",
+            "x": 1858,
+            "y": 790,
+            "button": "left",
+            "element": "[PaneControl] OCR: as",
+            "object_name": "[PaneControl] OCR: as",
+            "delay": 3.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": ""
+            },
+            "ocr_text": "",
+            "image_path": "WN YIELD 7D_images\\Step_14_click.png"
+        },
+        {
+            "type": "click",
+            "x": 1880,
+            "y": 1009,
+            "button": "left",
+            "element": "[PaneControl] OCR: Bn",
+            "object_name": "[PaneControl] OCR: Bn",
+            "delay": 1.93,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "Bn"
+            },
+            "ocr_text": "Bn",
+            "image_path": "WN YIELD 7D_images\\Step_15_click.png",
+            "smart_wait_timeout": 20.0
+        },
+        {
+            "type": "loading_check",
+            "region": [
+                858,
+                447,
+                1060,
+                592
+            ],
+            "threshold": 0.8,
+            "timeout": 300.0,
+            "element": "",
+            "object_name": "Wait Max 300.0s (Sim < 0.8)",
+            "delay": 10.0,
+            "image_path": "WN YIELD 7D_images\\Step_17_loading_check.png"
+        },
+        {
+            "type": "click",
+            "x": 474,
+            "y": 100,
+            "button": "left",
+            "element": "[PaneControl] OCR: tout Baten ele",
+            "object_name": "[PaneControl] OCR: tout Baten ele",
+            "delay": 1.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "tout Baten ele"
+            },
+            "ocr_text": "tout Baten ele",
+            "image_path": "WN YIELD 7D_images\\Step_16_click.png",
+            "smart_wait_timeout": 20.0
+        },
+        {
+            "type": "click",
+            "x": 998,
+            "y": 291,
+            "button": "left",
+            "element": "Unknown Element",
+            "object_name": "Unknown Element",
+            "delay": 1.32,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": ""
+            },
+            "ocr_text": "",
+            "image_path": "WN YIELD 7D_images\\Step_17_click.png"
+        },
+        {
+            "type": "export_excel",
+            "filename": "IMPORT_YIELD.xlsx",
+            "copy_delay": 1.5,
+            "auto_select": true,
+            "select_mode": "Shift+PageDown Loop",
+            "pagedown_count": 400,
+            "template_file": "FORM_YIELD.xlsx",
+            "export_dir": "\\\\172.16.102.82\\fab_chip\\04. FAB TECH PHOTO\\01. PHOTO PROCESS\\01. MEMBER\\700301_NGUYEN LY HUYNH\\2026\\YMS DATA\\YIELD_APP",
+            "object_name": "YIELD_APP/IMPORT_YIELD.xlsx",
+            "element": "",
+            "delay": 0.5,
+            "x": 459,
+            "y": 302,
+            "smart_wait_timeout": 300.0
+        },
+        {
+            "type": "click",
+            "x": 276,
+            "y": 98,
+            "button": "left",
+            "element": "[PaneControl] OCR: ch Chart sw Output i Batch CH",
+            "object_name": "[PaneControl] OCR: ch Chart sw Output i Batch CH",
+            "delay": 3.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "ch Chart sw Output i Batch CH"
+            },
+            "ocr_text": "ch Chart sw Output i Batch CH",
+            "image_path": "WN YIELD 7D_images\\Step_19_click.png"
+        },
+        {
+            "type": "click",
+            "x": 623,
+            "y": 460,
+            "button": "left",
+            "element": "[PaneControl] OCR: iM",
+            "object_name": "[PaneControl] OCR: iM",
+            "delay": 2.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "iM"
+            },
+            "ocr_text": "iM",
+            "image_path": "WN YIELD 7D_images\\Step_20_click.png"
+        },
+        {
+            "type": "click",
+            "x": 1018,
+            "y": 525,
+            "button": "left",
+            "element": "[PaneControl] OCR: po",
+            "object_name": "[PaneControl] OCR: po",
+            "delay": 3.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "po"
+            },
+            "ocr_text": "po",
+            "image_path": "WN YIELD 7D_images\\Step_21_click.png"
+        },
+        {
+            "type": "loading_check",
+            "region": [
+                540,
+                541,
+                630,
+                723
+            ],
+            "threshold": 0.8,
+            "timeout": 600.0,
+            "element": "",
+            "object_name": "Wait Max 600.0s (Sim < 0.8)",
+            "delay": 10.0,
+            "image_path": "WN YIELD 7D_images\\Step_24_loading_check.png"
+        },
+        {
+            "type": "select_items_by_name",
+            "items": [
+                "DVF",
+                "DVF1",
+                "DVF_L",
+                "IR",
+                "VF0",
+                "VF1",
+                "VF2",
+                "VF3",
+                "VR",
+                "WD",
+                "WH",
+                "WP",
+                "Watt"
+            ],
+            "group_automation_id": "ultraGroupBox1",
+            "box_name": "RANK",
+            "window_name": "Quality Analysis [RankTrend]",
+            "checkbox_offset_x": 10,
+            "object_name": "[RANK] DVF, DVF1, DVF_L...",
+            "element": "",
+            "delay": 1.0,
+            "smart_wait_timeout": 300.0
+        },
+        {
+            "type": "click",
+            "x": 1876,
+            "y": 792,
+            "button": "left",
+            "element": "[PaneControl] OCR: a 4",
+            "object_name": "[PaneControl] OCR: a 4",
+            "delay": 1.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "a 4"
+            },
+            "ocr_text": "a 4",
+            "image_path": "WN YIELD 7D_images\\Step_23_click.png"
+        },
+        {
+            "type": "click",
+            "x": 1853,
+            "y": 1003,
+            "button": "left",
+            "element": "Unknown Element",
+            "object_name": "Unknown Element",
+            "delay": 1.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": ""
+            },
+            "ocr_text": "",
+            "image_path": "WN YIELD 7D_images\\Step_24_click.png",
+            "smart_wait_timeout": 20.0
+        },
+        {
+            "type": "loading_check",
+            "region": [
+                861,
+                445,
+                1062,
+                592
+            ],
+            "threshold": 0.8,
+            "timeout": 300.0,
+            "element": "",
+            "object_name": "Wait Max 300.0s (Sim < 0.8)",
+            "delay": 10.0,
+            "image_path": "WN YIELD 7D_images\\Step_27_loading_check.png"
+        },
+        {
+            "type": "click",
+            "x": 452,
+            "y": 103,
+            "button": "left",
+            "element": "[PaneControl] OCR: Output _ ae patch __Help _ ANS tATIO",
+            "object_name": "[PaneControl] OCR: Output _ ae patch __Help _ ANS tATIO",
+            "delay": 1.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "Output _ ae patch __Help _ ANS tATIO"
+            },
+            "ocr_text": "Output _ ae patch __Help _ ANS tATIO",
+            "image_path": "WN YIELD 7D_images\\Step_25_click.png"
+        },
+        {
+            "type": "click",
+            "x": 834,
+            "y": 305,
+            "button": "left",
+            "element": "[PaneControl] OCR: c SBUCLOLUD MANUFAC URING uaa",
+            "object_name": "[PaneControl] OCR: c SBUCLOLUD MANUFAC URING uaa",
+            "delay": 1.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "c SBUCLOLUD MANUFAC URING uaa"
+            },
+            "ocr_text": "c SBUCLOLUD MANUFAC URING uaa",
+            "image_path": "WN YIELD 7D_images\\Step_26_click.png"
+        },
+        {
+            "type": "export_excel",
+            "filename": "IMPORT_AVERAGE.xlsx",
+            "copy_delay": 1.5,
+            "auto_select": true,
+            "select_mode": "Shift+PageDown Loop",
+            "pagedown_count": 400,
+            "template_file": "IMPORT_AVERAGE.xlsx",
+            "export_dir": "\\\\172.16.102.82\\fab_chip\\04. FAB TECH PHOTO\\01. PHOTO PROCESS\\01. MEMBER\\700301_NGUYEN LY HUYNH\\2026\\YMS DATA\\YIELD_APP",
+            "object_name": "YIELD_APP/IMPORT_AVERAGE.xlsx",
+            "element": "",
+            "delay": 0.5,
+            "x": 344,
+            "y": 300,
+            "smart_wait_timeout": 300.0
+        },
+        {
+            "type": "click",
+            "x": 270,
+            "y": 97,
+            "button": "left",
+            "element": "[PaneControl] OCR: rch Charts Output Batch CS",
+            "object_name": "[PaneControl] OCR: rch Charts Output Batch CS",
+            "delay": 1.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "rch Charts Output Batch CS"
+            },
+            "ocr_text": "rch Charts Output Batch CS",
+            "image_path": "WN YIELD 7D_images\\Step_28_click.png"
+        },
+        {
+            "type": "click",
+            "x": 643,
+            "y": 745,
+            "button": "left",
+            "element": "[PaneControl] OCR: oF CAVG OCSTDE QOAVGE-OF OCOFE",
+            "object_name": "[PaneControl] OCR: oF CAVG OCSTDE QOAVGE-OF OCOFE",
+            "delay": 1.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "oF CAVG OCSTDE QOAVGE-OF OCOFE"
+            },
+            "ocr_text": "oF CAVG OCSTDE QOAVGE-OF OCOFE",
+            "image_path": "WN YIELD 7D_images\\Step_29_click.png"
+        },
+        {
+            "type": "click",
+            "x": 1872,
+            "y": 793,
+            "button": "left",
+            "element": "Unknown Element",
+            "object_name": "Unknown Element",
+            "delay": 1.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": ""
+            },
+            "ocr_text": "",
+            "image_path": "WN YIELD 7D_images\\Step_30_click.png"
+        },
+        {
+            "type": "click",
+            "x": 1848,
+            "y": 1010,
+            "button": "left",
+            "element": "[PaneControl] OCR: an",
+            "object_name": "[PaneControl] OCR: an",
+            "delay": 1.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "an"
+            },
+            "ocr_text": "an",
+            "image_path": "WN YIELD 7D_images\\Step_31_click.png",
+            "smart_wait_timeout": 20.0
+        },
+        {
+            "type": "loading_check",
+            "region": [
+                858,
+                444,
+                1061,
+                593
+            ],
+            "threshold": 0.8,
+            "timeout": 300.0,
+            "element": "",
+            "object_name": "Wait Max 300.0s (Sim < 0.8)",
+            "delay": 10.0,
+            "image_path": "WN YIELD 7D_images\\Step_35_loading_check.png"
+        },
+        {
+            "type": "click",
+            "x": 493,
+            "y": 96,
+            "button": "left",
+            "element": "[PaneControl] OCR: t Batch Help",
+            "object_name": "[PaneControl] OCR: t Batch Help",
+            "delay": 1.0,
+            "ui_props": {
+                "name": "",
+                "automation_id": "",
+                "class_name": "TkChild",
+                "control_type": "PaneControl",
+                "full_path": "",
+                "ocr_text": "t Batch Help"
+            },
+            "ocr_text": "t Batch Help",
+            "image_path": "WN YIELD 7D_images\\Step_32_click.png"
+        },
+        {
+            "type": "export_excel",
+            "filename": "IMPORT_DEFECT.xlsx",
+            "copy_delay": 1.5,
+            "auto_select": true,
+            "select_mode": "Shift+PageDown Loop",
+            "pagedown_count": 400,
+            "template_file": "IMPORT_DEFECT.xlsx",
+            "export_dir": "\\\\172.16.102.82\\fab_chip\\04. FAB TECH PHOTO\\01. PHOTO PROCESS\\01. MEMBER\\700301_NGUYEN LY HUYNH\\2026\\YMS DATA\\YIELD_APP",
+            "object_name": "YIELD_APP/IMPORT_DEFECT.xlsx",
+            "element": "",
+            "delay": 0.5,
+            "x": 829,
+            "y": 297,
+            "smart_wait_timeout": 300.0
+        }
+    ]
+}

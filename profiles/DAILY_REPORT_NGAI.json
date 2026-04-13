@@ -1,0 +1,111 @@
+{
+    "name": "DAILY_REPORT_NGAI",
+    "actions": [
+        {
+            "type": "open_excel",
+            "path": "//172.16.102.82/fab_chip/04. FAB TECH PHOTO/01. PHOTO PROCESS/01. MEMBER/700301_NGUYEN LY HUYNH/2026/YMS DATA/DAILY_WIP/Y26_ChipTech_MoveFrontSummary_R01.xlsm",
+            "object_name": "Open Excel: Y26_ChipTech_MoveFrontSummary_R01.xlsm",
+            "delay": 2.0
+        },
+        {
+            "type": "click",
+            "x": 394,
+            "y": 161,
+            "button": "left",
+            "element": "ce",
+            "object_name": "ce",
+            "delay": 3.04,
+            "image_path": "DAILY_REPORT_NGAI_images\\Step_02_click.png"
+        },
+        {
+            "type": "click",
+            "x": 1751,
+            "y": 250,
+            "button": "left",
+            "element": "Y26_ChipTech_MoveFrontSummary_R01.xlsm [EXCEL7]",
+            "object_name": "Y26_ChipTech_MoveFrontSummary_R01.xlsm [EXCEL7]",
+            "delay": 5.92,
+            "image_path": "DAILY_REPORT_NGAI_images\\Step_03_click.png"
+        },
+        {
+            "type": "loading_check",
+            "region": [
+                839,
+                571,
+                1151,
+                666
+            ],
+            "threshold": 0.8,
+            "timeout": 300.0,
+            "element": "",
+            "object_name": "Wait Max 300.0s (Sim < 0.8)",
+            "delay": 10.0,
+            "image_path": "DAILY_REPORT_NGAI_images\\Step_05_loading_check.png"
+        },
+        {
+            "type": "click",
+            "x": 1120,
+            "y": 600,
+            "button": "left",
+            "element": "Y26_ChipTech_MoveFrontSummary_R01.xlsm [EXCEL7]",
+            "object_name": "Y26_ChipTech_MoveFrontSummary_R01.xlsm [EXCEL7]",
+            "delay": 3.4,
+            "image_path": "DAILY_REPORT_NGAI_images\\Step_05_click.png"
+        },
+        {
+            "type": "click",
+            "x": 1752,
+            "y": 305,
+            "button": "left",
+            "element": "EMAIL",
+            "object_name": "EMAIL",
+            "delay": 3.0,
+            "image_path": "DAILY_REPORT_NGAI_images\\Step_05_click.png"
+        },
+        {
+            "type": "loading_check",
+            "region": [
+                838,
+                568,
+                1094,
+                626
+            ],
+            "threshold": 0.8,
+            "timeout": 300.0,
+            "element": "",
+            "object_name": "Wait Max 300.0s (Sim < 0.8)",
+            "delay": 2.47,
+            "image_path": "DAILY_REPORT_NGAI_images\\Step_08_loading_check.png"
+        },
+        {
+            "type": "click",
+            "x": 1032,
+            "y": 602,
+            "button": "left",
+            "element": "Y26_ChipTech_MoveFrontSummary_R01.xlsm [EXCEL7]",
+            "object_name": "Y26_ChipTech_MoveFrontSummary_R01.xlsm [EXCEL7]",
+            "delay": 15.5,
+            "image_path": "DAILY_REPORT_NGAI_images\\Step_08_click.png"
+        },
+        {
+            "type": "click",
+            "x": 1903,
+            "y": 14,
+            "button": "left",
+            "element": "Ribbon [MsoCommandBar]",
+            "object_name": "Ribbon [MsoCommandBar]",
+            "delay": 3.0,
+            "image_path": "DAILY_REPORT_NGAI_images\\Step_08_click.png"
+        },
+        {
+            "type": "click",
+            "x": 883,
+            "y": 553,
+            "button": "left",
+            "element": "Y26_ChipTech_MoveFrontSummary_R01.xlsm [EXCEL7]",
+            "object_name": "Y26_ChipTech_MoveFrontSummary_R01.xlsm [EXCEL7]",
+            "delay": 2.23,
+            "image_path": "DAILY_REPORT_NGAI_images\\Step_09_click.png"
+        }
+    ]
+}

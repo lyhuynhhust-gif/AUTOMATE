@@ -1,0 +1,19 @@
+[
+    {
+        "profile": "WN YIELD 7D",
+        "frequency": "Daily",
+        "time": "15:20:00",
+        "raw_value": "15:20:00",
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "day": 1,
+        "note": ""
+    }
+]

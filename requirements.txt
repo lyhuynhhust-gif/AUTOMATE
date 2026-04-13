@@ -1,0 +1,30 @@
+# SSV Power Automate System V14 - Dependencies
+# Run: pip install -r requirements.txt
+
+# UI Framework
+customtkinter>=5.2.0
+Pillow>=10.0.0
+
+# Automation & Input Control
+pyautogui>=0.9.54
+pynput>=1.7.6
+keyboard>=0.13.5
+pyperclip>=1.8.2
+
+# Screen & Image Processing
+numpy>=1.24.0
+pytesseract>=0.3.10
+
+# Excel & Data
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Windows API
+pywin32>=306
+pywinauto>=0.6.8
+comtypes>=1.2.0
+uiautomation>=2.0.18
+
+# System
+psutil>=5.9.0
+pystray>=0.19.0

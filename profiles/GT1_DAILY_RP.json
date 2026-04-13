@@ -1,0 +1,136 @@
+{
+    "name": "GT1_DAILY_RP",
+    "actions": [
+        {
+            "type": "open_app",
+            "app_name": "YMS Vina",
+            "delay": 1.5
+        },
+        {
+            "type": "click",
+            "x": 287,
+            "y": 44,
+            "button": "left",
+            "element": "n Quality Manag EQP Managem Quality Analys 7",
+            "object_name": "n Quality Manag EQP Managem Quality Analys 7",
+            "delay": 2.01,
+            "image_path": "GT1_DAILY_RP_images\\Step_01_click.png"
+        },
+        {
+            "type": "click",
+            "x": 78,
+            "y": 599,
+            "button": "left",
+            "element": "PQ",
+            "object_name": "PQ",
+            "delay": 1.48,
+            "image_path": "GT1_DAILY_RP_images\\Step_02_click.png"
+        },
+        {
+            "type": "loading_check",
+            "region": [
+                612,
+                382,
+                1320,
+                670
+            ],
+            "threshold": 0.8,
+            "timeout": 300.0,
+            "element": "",
+            "object_name": "Wait Max 300.0s (Sim < 0.8)",
+            "delay": 0.5,
+            "image_path": "GT1_DAILY_RP_images\\Step_04_loading_check.png"
+        },
+        {
+            "type": "click",
+            "x": 1043,
+            "y": 179,
+            "button": "left",
+            "element": "Hold Lot 7",
+            "object_name": "Hold Lot 7",
+            "delay": 5.0,
+            "image_path": "GT1_DAILY_RP_images\\Step_03_click.png"
+        },
+        {
+            "type": "click",
+            "x": 1125,
+            "y": 202,
+            "button": "left",
+            "element": "PartID Settings",
+            "object_name": "PartID Settings",
+            "delay": 3.0,
+            "image_path": "GT1_DAILY_RP_images\\Step_04_click.png"
+        },
+        {
+            "type": "click",
+            "x": 955,
+            "y": 176,
+            "button": "left",
+            "element": "M Hold Lot",
+            "object_name": "M Hold Lot",
+            "delay": 3.75,
+            "image_path": "GT1_DAILY_RP_images\\Step_05_click.png"
+        },
+        {
+            "type": "click",
+            "x": 944,
+            "y": 222,
+            "button": "left",
+            "element": "ee ne a ae",
+            "object_name": "ee ne a ae",
+            "delay": 3.88,
+            "image_path": "GT1_DAILY_RP_images\\Step_06_click.png"
+        },
+        {
+            "type": "click",
+            "x": 1834,
+            "y": 129,
+            "button": "left",
+            "element": "ee",
+            "object_name": "ee",
+            "delay": 8.43,
+            "image_path": "GT1_DAILY_RP_images\\Step_07_click.png"
+        },
+        {
+            "type": "loading_check",
+            "region": [
+                251,
+                273,
+                695,
+                522
+            ],
+            "threshold": 0.8,
+            "timeout": 300.0,
+            "element": "",
+            "object_name": "Wait Max 300.0s (Sim < 0.8)",
+            "delay": 6.8,
+            "image_path": "GT1_DAILY_RP_images\\Step_08_loading_check.png"
+        },
+        {
+            "type": "click",
+            "x": 223,
+            "y": 242,
+            "button": "left",
+            "element": "__ Process Step 9 _ Description Pr",
+            "object_name": "__ Process Step 9 _ Description Pr",
+            "delay": 5.87,
+            "image_path": "GT1_DAILY_RP_images\\Step_09_click.png"
+        },
+        {
+            "type": "hotkey",
+            "keys": [
+                "\u0003",
+                "ctrl_l"
+            ],
+            "element": "",
+            "object_name": "Hotkey: \u0003+ctrl_l",
+            "delay": 2.16
+        },
+        {
+            "type": "open_excel",
+            "path": "D:/Y26_ChipTech_MoveFrontSummary_R01.xlsx",
+            "object_name": "Open Excel: Y26_ChipTech_MoveFrontSummary_R01.xlsx",
+            "delay": 2.0
+        }
+    ]
+}
